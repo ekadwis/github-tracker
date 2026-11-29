@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Worry is a waste of emotional reserve."
-> — **Ayn Rand**
+> "Live your life and forget your age."
+> — **Norman Vincent Peale**
 <!-- END_QUOTE -->
 
 ---
