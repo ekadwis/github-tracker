@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Live your life and forget your age."
-> — **Norman Vincent Peale**
+> "Believe you can and you're halfway there."
+> — **Theodore Roosevelt**
 <!-- END_QUOTE -->
 
 ---
