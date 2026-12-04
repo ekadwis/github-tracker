@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "The traveler sees what he sees. The tourist sees what he has come to see."
-> — **Gilbert Chesterton**
+> "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all."
+> — **Miguel de Cervantes**
 <!-- END_QUOTE -->
 
 ---
