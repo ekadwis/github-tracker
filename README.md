@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all."
-> — **Miguel de Cervantes**
+> "Learning is a weightless treasure you can always carry easily."
+> — **Chinese Proverb**
 <!-- END_QUOTE -->
 
 ---
