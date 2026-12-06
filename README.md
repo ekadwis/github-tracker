@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Learning is a weightless treasure you can always carry easily."
-> — **Chinese Proverb**
+> "Things may come to those who wait, but only the things left by those who hustle."
+> — **Abraham Lincoln**
 <!-- END_QUOTE -->
 
 ---
