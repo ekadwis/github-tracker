@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Things may come to those who wait, but only the things left by those who hustle."
-> — **Abraham Lincoln**
+> "Everyone faces challenges in life. It's a matter of how you learn to overcome them and using them to your advantage."
+> — **Celestine Chua**
 <!-- END_QUOTE -->
 
 ---
