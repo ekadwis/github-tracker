@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Everyone faces challenges in life. It's a matter of how you learn to overcome them and using them to your advantage."
-> — **Celestine Chua**
+> "Better to have, and not need, than to need, and not have."
+> — **Franz Kafka**
 <!-- END_QUOTE -->
 
 ---
