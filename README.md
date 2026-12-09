@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Better to have, and not need, than to need, and not have."
-> — **Franz Kafka**
+> "It is amazing what you can accomplish if you do not care who gets the credit."
+> — **Harry S. Truman**
 <!-- END_QUOTE -->
 
 ---
