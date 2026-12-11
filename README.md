@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "No matter how tall the mountain is, it cannot block the sun."
-> — **Chinese Proverb**
+> "Creative people are often found either disagreeable or intimidating by mediocrities."
+> — **Criss Jami**
 <!-- END_QUOTE -->
 
 ---
