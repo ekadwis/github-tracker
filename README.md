@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "The more you extend kindness to yourself, the more it will become your automatic response to others."
-> — **Wayne Dyer**
+> "To seek is to suffer. To seek nothing is bliss."
+> — **Bodhidharma**
 <!-- END_QUOTE -->
 
 ---
