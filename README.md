@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "To seek is to suffer. To seek nothing is bliss."
-> — **Bodhidharma**
+> "Don't be afraid of missing opportunities. Behind every failure is an opportunity somebody wishes they had missed."
+> — **Lily Tomlin**
 <!-- END_QUOTE -->
 
 ---
