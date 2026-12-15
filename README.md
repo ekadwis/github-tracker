@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Don't be afraid of missing opportunities. Behind every failure is an opportunity somebody wishes they had missed."
-> — **Lily Tomlin**
+> "Far more crucial than what we know or do not know is what we do not want to know."
+> — **Eric Hoffer**
 <!-- END_QUOTE -->
 
 ---
