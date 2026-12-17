@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Avoiding danger is no safer in the long run than exposure."
-> — **Helen Keller**
+> "People who say it cannot be done should not interrupt those who are doing it."
+> — **George Bernard Shaw**
 <!-- END_QUOTE -->
 
 ---
