@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "People who say it cannot be done should not interrupt those who are doing it."
-> — **George Bernard Shaw**
+> "The trouble with most of us is that we'd rather be ruined by praise than saved by criticism."
+> — **Norman Vincent Peale**
 <!-- END_QUOTE -->
 
 ---
