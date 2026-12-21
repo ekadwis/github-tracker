@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "The fact of the matter is that there will be nothing learned from any challenge in which we don't try our hardest."
-> — **Josh Waitzkin**
+> "Life is like underwear, should be changed twice a day."
+> — **Ray Bradbury**
 <!-- END_QUOTE -->
 
 ---
