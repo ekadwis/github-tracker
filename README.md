@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Life is like underwear, should be changed twice a day."
-> — **Ray Bradbury**
+> "You gain strength, courage and confidence by every experience in which you really stop to look fear in the face."
+> — **Eleanor Roosevelt**
 <!-- END_QUOTE -->
 
 ---
