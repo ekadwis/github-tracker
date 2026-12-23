@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "You gain strength, courage and confidence by every experience in which you really stop to look fear in the face."
-> — **Eleanor Roosevelt**
+> "The power of human thought grows exponentially with the number of minds that share that thought."
+> — **Dan Brown**
 <!-- END_QUOTE -->
 
 ---
