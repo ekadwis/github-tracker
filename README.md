@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "The power of human thought grows exponentially with the number of minds that share that thought."
-> — **Dan Brown**
+> "Find your Light; They can't love you if they can't see you."
+> — **Bette Midler**
 <!-- END_QUOTE -->
 
 ---
