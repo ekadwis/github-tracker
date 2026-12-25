@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Find your Light; They can't love you if they can't see you."
-> — **Bette Midler**
+> "You can never get enough of what you don't need to make you happy."
+> — **Eric Hoffer**
 <!-- END_QUOTE -->
 
 ---
