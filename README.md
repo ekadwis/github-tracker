@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "You can never get enough of what you don't need to make you happy."
-> — **Eric Hoffer**
+> "Every traveler has a home of his own, and he learns to appreciate it the more from his wandering."
+> — **Charles Dickens**
 <!-- END_QUOTE -->
 
 ---
