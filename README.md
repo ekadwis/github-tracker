@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Every traveler has a home of his own, and he learns to appreciate it the more from his wandering."
-> — **Charles Dickens**
+> "Bad things are not the worst things that can happen to us. NOTHING is the worst thing that can happen to us."
+> — **Richard Bach**
 <!-- END_QUOTE -->
 
 ---
