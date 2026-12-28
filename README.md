@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Bad things are not the worst things that can happen to us. NOTHING is the worst thing that can happen to us."
-> — **Richard Bach**
+> "It is not enough to win a war; it is more important to organize the peace."
+> — **Aristotle**
 <!-- END_QUOTE -->
 
 ---
