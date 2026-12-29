@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "It is not enough to win a war; it is more important to organize the peace."
-> — **Aristotle**
+> "Your neighbor is the man who needs you."
+> — **Elbert Hubbard**
 <!-- END_QUOTE -->
 
 ---
