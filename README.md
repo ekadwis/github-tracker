@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Your neighbor is the man who needs you."
-> — **Elbert Hubbard**
+> "Reflect upon your present blessings of which every man has many - not on your past misfortunes, of which all men have some."
+> — **Charles Dickens**
 <!-- END_QUOTE -->
 
 ---
