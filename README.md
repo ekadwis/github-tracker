@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "Reflect upon your present blessings of which every man has many - not on your past misfortunes, of which all men have some."
-> — **Charles Dickens**
+> "The first thing you learn in life is you're a fool. The last thing you learn in life is you're the same fool."
+> — **Ray Bradbury**
 <!-- END_QUOTE -->
 
 ---
