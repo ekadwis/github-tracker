@@ -3,8 +3,8 @@
 Selamat datang di repository saya!
 
 <!-- START_QUOTE -->
-> "The truly rich men are the ones who have health, loved ones and a work they love."
-> — **Maxime Lagace**
+> "One machine can do the work of fifty ordinary men. No machine can do the work of one extraordinary man."
+> — **Elbert Hubbard**
 <!-- END_QUOTE -->
 
 ---
